@@ -1,0 +1,3 @@
+lang:pt_br
+renderDistance:8
+simulationDistance:6
